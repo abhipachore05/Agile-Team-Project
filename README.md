@@ -9,3 +9,7 @@ To undestand agile methodology and learn team colloboration using Github.
 2. Pachore Shital
 3. Pachore Payal
 
+Project Domain
+Web Application
+
+##Technologies Used -HTML -CSS -PHP -MYSQL
